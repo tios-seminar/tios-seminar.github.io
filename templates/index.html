@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{SITE_TITLE}}</title>
+  <meta name="description" content="{{SITE_DESCRIPTION}}" />
+  <meta property="og:title" content="{{SITE_TITLE}}" />
+  <meta property="og:description" content="{{SITE_DESCRIPTION}}" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#">TIOS<span class="brand-dot"></span></a>
+      <nav class="nav-links">
+        <a href="#upcoming" data-i18n="nav_upcoming">Upcoming</a>
+        <a href="#archive" data-i18n="nav_archive">Archive</a>
+        <a href="#organizers" data-i18n="nav_organizers">Organizers</a>
+        <a href="#participate" data-i18n="nav_participate">Participate</a>
+        <button id="lang-toggle" class="lang-btn" data-i18n="lang_toggle">中文</button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-kicker" id="hero-kicker">TIOS · ONLINE SEMINAR SERIES</span>
+      <h1 id="hero-title">{{SITE_TITLE}}</h1>
+      <p class="hero-subtitle" id="hero-subtitle">{{SITE_DESCRIPTION}}</p>
+      <p class="hero-about" id="hero-about"></p>
+      <div class="hero-facts">
+        <div class="fact-item">
+          <span class="fact-label" data-i18n="fact_platform">Venue</span>
+          <span class="fact-value" id="fact-platform-val"></span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label" data-i18n="fact_format">Format</span>
+          <span class="fact-value" id="fact-format-val"></span>
+        </div>
+        <div class="fact-item">
+          <span class="fact-label" data-i18n="fact_cadence">Series</span>
+          <span class="fact-value" id="fact-cadence-val"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="upcoming">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker" data-i18n="kicker_upcoming">Schedule</span>
+          <h2 data-i18n="upcoming_title">Upcoming Seminars</h2>
+        </div>
+      </div>
+      <div id="upcoming-list" class="seminar-list"></div>
+    </section>
+
+    <section class="section" id="archive">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker" data-i18n="kicker_archive">Repository</span>
+          <h2 data-i18n="archive_title">Past Seminars</h2>
+        </div>
+        <div id="year-tabs" class="year-tabs"></div>
+      </div>
+      <div id="archive-list" class="seminar-list"></div>
+    </section>
+
+    <section class="section" id="organizers">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker" data-i18n="kicker_organizers">Committee</span>
+          <h2 data-i18n="organizers_title">Organizers</h2>
+        </div>
+      </div>
+      <div id="organizers-list" class="organizers-grid"></div>
+    </section>
+
+    <section class="section" id="participate">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker" data-i18n="kicker_participate">Community</span>
+          <h2 data-i18n="participate_title">Participate & Follow</h2>
+        </div>
+      </div>
+      <div id="participate-grid" class="participate-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span id="footer-text"></span>
+  </footer>
+
+  <script id="tios-data" type="application/json">{{TIOS_DATA_JSON}}</script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
