@@ -1,0 +1,53 @@
+# ==============================================================================
+# TIOS Site Configuration
+# ==============================================================================
+
+site_url: "https://tios-seminar.github.io"
+short_name: "TIOS"
+eyebrow: "Working Paper Series"
+title: "Theoretical Industrial Organization Seminar"
+lead: "An online seminar series on working papers in theoretical industrial organization and related areas of microeconomic theory."
+
+research_scope:
+  intro: "TIOS welcomes theoretical research on firm behavior, market organization, and competition."
+  topics:
+    - "Oligopoly, pricing, and market structure"
+    - "Product differentiation and consumer search"
+    - "Information design and disclosure"
+    - "Vertical relations and contracting"
+    - "Innovation, entry, and market dynamics"
+    - "Digital platforms, data, and artificial intelligence"
+    - "Competition policy and regulation"
+
+seminar_format:
+  presentation: "Each seminar features a working paper presented by one of its authors, followed by an open discussion."
+  duration: "90 minutes"
+  venue: "Online via Tencent Meeting. No registration is required."
+  recordings: "Recordings may be made available with the speakers’ permission."
+
+presenting:
+  paragraphs:
+    - "Speakers are primarily invited by the organizers. We also welcome proposals from researchers interested in presenting their working papers in theoretical industrial organization and related areas of microeconomic theory."
+    - "To propose a presentation, please email us the following information:"
+  items:
+    - "Name and institutional affiliation"
+    - "Paper title and abstract"
+    - "Preferred presentation dates"
+    - "A draft of the paper, if available"
+  cta_label: "Propose a presentation"
+  email_subject: "TIOS Presentation Proposal"
+
+contact:
+  email: "Sjm626828@163.com"
+
+# Channels remain cleanly hidden until their URL or official account name is filled in.
+channels:
+  wechat_name: ""
+  wechat_url: ""
+  wechat_note: "Seminar announcements and meeting information"
+  bilibili_url: ""
+  bilibili_note: "Seminar recordings"
+  xiaohongshu_url: ""
+  xiaohongshu_note: "Seminar announcements and highlights"
+
+copyright_year: "2026"

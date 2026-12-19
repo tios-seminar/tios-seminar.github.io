@@ -1,0 +1,10 @@
+# ==============================================================================
+# Organizers (Displayed on the About page; add entries once finalized)
+#
+# Example:
+#   - name: "San Zhang"
+#     affiliation: "School of Economics, Renmin University of China"
+#     url: "https://example.edu/~szhang"
+# ==============================================================================
+
+organizers: []

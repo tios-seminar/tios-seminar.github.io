@@ -1,0 +1,38 @@
+# ==============================================================================
+# TIOS Seminar List
+#
+# Every entry automatically builds its own permanent detail page:
+#   https://tios-seminar.github.io/seminars/<slug>/
+#
+# - status: "upcoming" (shown on Home & Schedule) | "past" (shown on Archive)
+# - date: YYYY-MM-DD (auto-formats weekday & generates .ics calendar download)
+# - Empty fields ("") are automatically hidden on the site.
+# ==============================================================================
+
+seminars:
+  - slug: "2026-12-30"
+    status: "upcoming"
+    year: 2026
+    date: "2026-12-30"
+    time: "19:30–21:00"
+    title: "Title to Be Announced"
+    speaker: "李国鹏"
+    affiliation: ""
+    speaker_url: ""
+    speaker_bio: ""
+    coauthors: ""
+    discussant: ""
+    discussant_affiliation: ""
+    abstract: ""
+    venue: "Online via Tencent Meeting"
+    meeting_id: ""
+    meeting_url: ""
+    paper_url: ""
+    slides_url: ""
+    recording_url: ""
+    published_version:
+      journal: ""
+      year: ""
+      volume: ""
+      pages: ""
+      doi: ""
