@@ -1,38 +1,16 @@
-# ==============================================================================
-# TIOS Seminar List
-#
-# Every entry automatically builds its own permanent detail page:
-#   https://tios-seminar.github.io/seminars/<slug>/
-#
-# - status: "upcoming" (shown on Home & Schedule) | "past" (shown on Archive)
-# - date: YYYY-MM-DD (auto-formats weekday & generates .ics calendar download)
-# - Empty fields ("") are automatically hidden on the site.
-# ==============================================================================
-
+# 会后将 upcoming 改为 past。首页显示日期最早的 upcoming。
 seminars:
   - slug: "2026-12-30"
     status: "upcoming"
-    year: 2026
     date: "2026-12-30"
-    time: "19:30–21:00"
-    title: "Title to Be Announced"
-    speaker: "李国鹏"
-    affiliation: ""
-    speaker_url: ""
-    speaker_bio: ""
-    coauthors: ""
-    discussant: ""
-    discussant_affiliation: ""
-    abstract: ""
-    venue: "Online via Tencent Meeting"
-    meeting_id: ""
-    meeting_url: ""
+    time: "19:30–22:00"
+    title: "Competitive Pricing in Multiplex Network"
+    speaker: "Guopeng Li"
+    speaker_url: "https://guopenglieco.github.io/"
+    discussant: "Chengqing Li"
+    discussant_url: "https://sites.google.com/view/chengqingli"
+    meeting_id: "639-623-780"
+    meeting_url: "https://meeting.tencent.com/dm/kDg61Ym0a8u1"
     paper_url: ""
     slides_url: ""
     recording_url: ""
-    published_version:
-      journal: ""
-      year: ""
-      volume: ""
-      pages: ""
-      doi: ""
