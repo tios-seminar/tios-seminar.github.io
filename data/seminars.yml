@@ -1,54 +1,38 @@
 # ==============================================================================
-# TIOS 汇报列表（日常更新只需要编辑这个文件！）
+# TIOS Seminar List
 #
-# 使用说明：
-# 1. 新增一期汇报时，复制下方条目模板粘贴到 seminars: 最上方。
-# 2. status 填 "upcoming"（近期预告）或 "past"（往期归档）。
-# 3. 汇报结束后，把 status 改为 "past"，并补充 slides_url / bilibili_url 即可自动归档。
-# 4. 暂时没有的链接保留 ""，网页会自动隐藏对应按钮。
+# Every entry automatically builds its own permanent detail page:
+#   https://tios-seminar.github.io/seminars/<slug>/
+#
+# - status: "upcoming" (shown on Home & Schedule) | "past" (shown on Archive)
+# - date: YYYY-MM-DD (auto-formats weekday & generates .ics calendar download)
+# - Empty fields ("") are automatically hidden on the site.
 # ==============================================================================
 
 seminars:
-  - id: "2026-12-01"
-    status: "upcoming"          # upcoming = 近期预告 | past = 往期归档
+  - slug: "2026-12-30"
+    status: "upcoming"
     year: 2026
-    date: "2026-12-XX"          # 建议格式 YYYY-MM-DD
-    time_bjt: "20:00 - 21:00 (UTC+8)"
-    speaker: "[Speaker Name / 主讲人姓名]"
-    affiliation: "[University / 所在院校]"
+    date: "2026-12-30"
+    time: "19:30–21:00"
+    title: "Title to Be Announced"
+    speaker: "李国鹏"
+    affiliation: ""
     speaker_url: ""
-    title: "[Working Paper Title / 月底首场工作论文题目]"
-    coauthors: "[Co-author(s), optional / 合作者，选填]"
-    discussant: "[Guest Discussant, optional / 特邀点评人，选填]"
-    discussant_affiliation: "[Affiliation / 所在院校]"
-    abstract: >
-      [在此填写论文英文或中文摘要。网页默认收起摘要以保持版面清爽，点击“Abstract / 论文摘要”即可展开阅读。]
-    meeting_platform: "Tencent Meeting / 腾讯会议"
-    meeting_id: "[XXX-XXX-XXX]"
-    meeting_url: ""
-    paper_url: ""
-    slides_url: ""
-    bilibili_url: ""
-
-  # ---------------- 往期归档示例（正式上线后可替换为真实记录或删除） ----------------
-  - id: "2026-11-example"
-    status: "past"
-    year: 2026
-    date: "2026-11-XX"
-    time_bjt: "20:00 - 21:00 (UTC+8)"
-    speaker: "[Past Speaker Name / 往期主讲人示例]"
-    affiliation: "[University / 所在院校]"
-    speaker_url: ""
-    title: "[Archived Working Paper Title / 往期归档论文示例]"
+    speaker_bio: ""
     coauthors: ""
     discussant: ""
     discussant_affiliation: ""
-    abstract: >
-      [往期汇报摘要示例。汇报结束后只需把 status 改为 past 并回填 Slides 与 B 站回放链接，
-      即可按年份沉淀为学术档案。]
-    meeting_platform: "Tencent Meeting / 腾讯会议"
+    abstract: ""
+    venue: "Online via Tencent Meeting"
     meeting_id: ""
     meeting_url: ""
     paper_url: ""
     slides_url: ""
-    bilibili_url: ""
+    recording_url: ""
+    published_version:
+      journal: ""
+      year: ""
+      volume: ""
+      pages: ""
+      doi: ""

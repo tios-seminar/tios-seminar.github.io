@@ -1,25 +1,10 @@
 # ==============================================================================
-# 组织者与核心成员名单
+# Organizers (Displayed on the About page; add entries once finalized)
+#
+# Example:
+#   - name: "San Zhang"
+#     affiliation: "School of Economics, Renmin University of China"
+#     url: "https://example.edu/~szhang"
 # ==============================================================================
 
-organizers:
-  - name: "[Organizer Name 1 / 组织者姓名]"
-    affiliation: "[Department & University / 院系与高校]"
-    role:
-      en: "Organizer"
-      zh: "发起与组织者"
-    url: ""
-
-  - name: "[Organizer Name 2 / 组织者姓名]"
-    affiliation: "[Department & University / 院系与高校]"
-    role:
-      en: "Organizer"
-      zh: "发起与组织者"
-    url: ""
-
-  - name: "[Coordinator Name / 协调与维护同学]"
-    affiliation: "[Department & University / 院系与高校]"
-    role:
-      en: "Coordinator & Web Maintainer"
-      zh: "组织协调与网站维护"
-    url: ""
+organizers: []

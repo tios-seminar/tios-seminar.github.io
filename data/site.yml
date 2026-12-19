@@ -1,50 +1,53 @@
 # ==============================================================================
-# TIOS 网站基础配置（修改此文件即可更新全站标题、简介、链接与联系方式）
-# 提示：请保持冒号后的空格，以及英文引号成对出现。
+# TIOS Site Configuration
 # ==============================================================================
 
+site_url: "https://tios-seminar.github.io"
 short_name: "TIOS"
+eyebrow: "Working Paper Series"
+title: "Theoretical Industrial Organization Seminar"
+lead: "An online seminar series on working papers in theoretical industrial organization and related areas of microeconomic theory."
 
-title:
-  en: "Theoretical Industrial Organization Seminar"
-  zh: "理论产业组织研讨会 (TIOS)"
+research_scope:
+  intro: "TIOS welcomes theoretical research on firm behavior, market organization, and competition."
+  topics:
+    - "Oligopoly, pricing, and market structure"
+    - "Product differentiation and consumer search"
+    - "Information design and disclosure"
+    - "Vertical relations and contracting"
+    - "Innovation, entry, and market dynamics"
+    - "Digital platforms, data, and artificial intelligence"
+    - "Competition policy and regulation"
 
-subtitle:
-  en: "An online working-paper forum in theoretical industrial organization and microeconomic theory."
-  zh: "聚焦产业组织理论及相关微观理论工作论文的线上学术研讨会"
+seminar_format:
+  presentation: "Each seminar features a working paper presented by one of its authors, followed by an open discussion."
+  duration: "90 minutes"
+  venue: "Online via Tencent Meeting. No registration is required."
+  recordings: "Recordings may be made available with the speakers’ permission."
 
-about:
-  en: >
-    The Theoretical Industrial Organization Seminar (TIOS) brings together scholars and doctoral
-    researchers to present and discuss unpublished working papers in theoretical industrial
-    organization, platform economics, mechanism and information design, and applied microeconomic theory.
-  zh: >
-    理论产业组织研讨会（Theoretical Industrial Organization Seminar, TIOS）致力于为海内外学者与博士生
-    提供一个开放、常态化的线上工作论文（Working Paper）交流平台，涵盖产业组织理论、平台经济、
-    机制与信息设计及应用微观理论等前沿方向。
-
-quick_facts:
-  platform:
-    en: "Online via Tencent Meeting"
-    zh: "腾讯会议线上举行"
-  format:
-    en: "45 min Talk + 15 min Discussion & Q&A"
-    zh: "45 分钟论文汇报 + 15 分钟点评与讨论"
-  cadence:
-    en: "Regular Working-Paper Sessions"
-    zh: "常态化工作论文研讨"
+presenting:
+  paragraphs:
+    - "Speakers are primarily invited by the organizers. We also welcome proposals from researchers interested in presenting their working papers in theoretical industrial organization and related areas of microeconomic theory."
+    - "To propose a presentation, please email us the following information:"
+  items:
+    - "Name and institutional affiliation"
+    - "Paper title and abstract"
+    - "Preferred presentation dates"
+    - "A draft of the paper, if available"
+  cta_label: "Propose a presentation"
+  email_subject: "TIOS Presentation Proposal"
 
 contact:
-  email: "[tios.seminar@example.edu]"
-  submission_url: "" # 可填写问卷星/腾讯文档自荐链接；留空则自动使用邮件联系
+  email: "Sjm626828@163.com"
 
+# Channels remain cleanly hidden until their URL or official account name is filled in.
 channels:
-  wechat_name: "[公众号名称，如：TIOS 理论产业组织研讨会]"
-  wechat_note_zh: "关注公众号获取每期推文预告与腾讯会议参会密码"
-  wechat_note_en: "Follow our WeChat Official Account for seminar announcements and meeting access."
-  bilibili_url: ""      # 开通 B 站后填入主页链接，例如 https://space.bilibili.com/xxxxx
-  xiaohongshu_url: ""   # 开通小红书后填入主页链接
+  wechat_name: ""
+  wechat_url: ""
+  wechat_note: "Seminar announcements and meeting information"
+  bilibili_url: ""
+  bilibili_note: "Seminar recordings"
+  xiaohongshu_url: ""
+  xiaohongshu_note: "Seminar announcements and highlights"
 
-footer:
-  en: "Theoretical Industrial Organization Seminar (TIOS) · Maintained collaboratively on GitHub."
-  zh: "理论产业组织研讨会 (TIOS) · 基于 GitHub 开放协作维护。"
+copyright_year: "2026"
