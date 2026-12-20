@@ -85,7 +85,7 @@ def render_shell(site: dict, active_nav: str, page_title: str, main_html: str) -
   <meta name="description" content="{esc(site.get('lead', ''))}">
   <link rel="icon" type="image/svg+xml" href="{FAVICON_DATA_URI}">
   {GOOGLE_FONTS_LINK}
-  <link rel="stylesheet" href="/assets/style.css?v=5">
+  <link rel="stylesheet" href="/assets/style.css?v=7">
 </head>
 <body>
   <header class="site-header">
