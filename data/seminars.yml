@@ -1,16 +1,22 @@
-# 会后将 upcoming 改为 past。首页显示日期最早的 upcoming。
+# TIOS Seminar List
+# status: "upcoming" (shown on Home) | "past" (shown on Past Seminars)
+# date: YYYY-MM-DD
+# time: HH:MM–HH:MM (Beijing Time, UTC+8)
+
 seminars:
-  - slug: "2026-12-30"
-    status: "upcoming"
+  - status: "upcoming"
+    session: "No. 01"
     date: "2026-12-30"
     time: "19:30–22:00"
-    title: "Competitive Pricing in Multiplex Network"
-    speaker: "Guopeng Li"
-    speaker_url: "https://guopenglieco.github.io/"
+    title: "Competitive Pricing in Multiplex Networks"
+    presenter: "Guopeng Li"
+    presenter_affiliation: "Beijing Jiaotong University"
+    presenter_url: "https://guopenglieco.github.io/"
     discussant: "Chengqing Li"
+    discussant_affiliation: "Tsinghua University"
     discussant_url: "https://sites.google.com/view/chengqingli"
-    meeting_id: "639-623-780"
-    meeting_url: "https://meeting.tencent.com/dm/kDg61Ym0a8u1"
+    venue: "Emailed upon registration"
+    registration_url: "https://v.wjx.cn/vm/ts1aNEE.aspx"
     paper_url: ""
     slides_url: ""
     recording_url: ""

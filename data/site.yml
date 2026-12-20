@@ -1,4 +1,18 @@
-intro: "An online seminar series on working papers in theoretical industrial organization and related areas of microeconomic theory."
-email: "Sjm626828@163.com"
-# 有问卷后，填入完整链接，Coming soon 会自动消失。
-questionnaire_url: ""
+# TIOS Site Configuration
+site_url: "https://tios-seminar.github.io"
+short_name: "TIOS"
+title: "Theoretical Industrial Organization Seminar"
+lead: "An online seminar series on working papers in theoretical industrial organization and related areas of microeconomic theory."
+copyright_year: "2026"
+
+organizers:
+  - name: "Jingmin Huang"
+    url: "https://jingminhuangecon.github.io/"
+  - name: "Jinmeng Shi"
+    url: ""
+
+join:
+  intro: "Interested in attending or presenting a working paper? Please complete our short registration questionnaire."
+  questionnaire_label: "Registration Questionnaire"
+  questionnaire_url: "https://v.wjx.cn/vm/ts1aNEE.aspx"
+  email: "Sjm626828@163.com"
