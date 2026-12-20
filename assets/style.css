@@ -25,10 +25,9 @@ body {
 }
 
 .wrap {
-  width: 100%;
-  max-width: 1140px;
+  width: min(1260px, 90vw);
   margin: 0 auto;
-  padding: 0 48px;
+  padding: 0 24px;
 }
 
 /* Top Navigation Bar */
@@ -376,6 +375,7 @@ main {
 
 @media (max-width: 680px) {
   .wrap {
+    width: 100%;
     padding: 0 20px;
   }
 
