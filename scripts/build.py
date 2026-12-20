@@ -85,7 +85,7 @@ def render_shell(site: dict, active_nav: str, page_title: str, main_html: str) -
   <meta name="description" content="{esc(site.get('lead', ''))}">
   <link rel="icon" type="image/svg+xml" href="{FAVICON_DATA_URI}">
   {GOOGLE_FONTS_LINK}
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v=5">
 </head>
 <body>
   <header class="site-header">
@@ -103,7 +103,7 @@ def render_shell(site: dict, active_nav: str, page_title: str, main_html: str) -
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>&copy; {year} {short_name}</span>
+      <span>{short_name}</span>
       <span>{full_title}</span>
     </div>
   </footer>
